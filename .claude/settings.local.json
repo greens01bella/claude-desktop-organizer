@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python organize_desktop.py)",
+      "Bash(python organize_desktop.py --dry-run)"
+    ]
+  }
+}
